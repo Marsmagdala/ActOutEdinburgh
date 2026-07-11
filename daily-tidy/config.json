@@ -1,0 +1,32 @@
+{
+  "sources": ["~/Desktop", "~/Downloads"],
+
+  "destination_root": "",
+  "folder_name": "φ Sorted",
+
+  "min_age_minutes": 60,
+
+  "projects": {
+    "Act Out": ["act out", "actout", "act-out", "improv"],
+    "Worlds End": ["worlds end", "world's end", "worldsend"],
+    "align": ["align"],
+    "bigup_mandem": ["bigup", "mandem"],
+    "Phi Volume One": ["volume one", "phi book", "poetry"],
+    "Eclipse Ra": ["eclipse ra", "eclipsera"]
+  },
+
+  "types": {
+    "Music": ["mp3", "wav", "aiff", "aif", "flac", "m4a", "ogg", "mid", "midi",
+              "als", "alp", "logicx", "flp", "band", "sesx", "stems"],
+    "Video": ["mp4", "mov", "avi", "mkv", "webm", "m4v"],
+    "Images & Design": ["jpg", "jpeg", "png", "gif", "heic", "webp", "svg",
+                         "tiff", "psd", "ai", "fig", "sketch", "afdesign"],
+    "Writing": ["md", "txt", "rtf", "docx", "doc", "pages", "odt", "epub"],
+    "Admin": ["pdf", "csv", "xlsx", "xls", "numbers"],
+    "Code": ["py", "js", "ts", "html", "css", "json", "sh", "toml", "yml",
+             "yaml", "ipynb"],
+    "Archives": ["zip", "tar", "gz", "rar", "7z", "dmg", "iso"]
+  },
+
+  "ignore_names": ["desktop.ini", "thumbs.db", ".ds_store", "tidy.py", "config.json"]
+}
